@@ -16,39 +16,35 @@ const Header = () => {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <button 
+          <button
             onClick={() => scrollToSection("hero")}
-            className="luxury-heading text-2xl md:text-3xl font-semibold gold-gradient-text"
+            className="luxury-heading text-2xl md:text-3xl font-semibold"
+            style={{ color: '#652E2F' }}
           >
             ELANORA
           </button>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-10">
-            <button 
+            <button
               onClick={() => scrollToSection("categories")}
               className="text-sm tracking-[0.1em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
             >
               Collections
             </button>
-            <button 
+            <button
               onClick={() => scrollToSection("featured")}
               className="text-sm tracking-[0.1em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
             >
               Featured
             </button>
-            <button 
+            <button
               onClick={() => scrollToSection("about")}
               className="text-sm tracking-[0.1em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
             >
               About
             </button>
-            <Link 
-              to="/order"
-              className="text-sm tracking-[0.1em] uppercase bg-primary/10 text-primary px-4 py-2 rounded-full hover:bg-primary hover:text-primary-foreground transition-all duration-300"
-            >
-              Order Now
-            </Link>
+
           </nav>
 
           {/* Right Side */}
@@ -80,30 +76,25 @@ const Header = () => {
         {isMobileMenuOpen && (
           <nav className="md:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-md border-b border-border/30 py-6 animate-fade-in">
             <div className="flex flex-col items-center gap-6">
-              <button 
+              <button
                 onClick={() => scrollToSection("categories")}
                 className="text-sm tracking-[0.1em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
               >
                 Collections
               </button>
-              <button 
+              <button
                 onClick={() => scrollToSection("featured")}
                 className="text-sm tracking-[0.1em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
               >
                 Featured
               </button>
-              <button 
+              <button
                 onClick={() => scrollToSection("about")}
                 className="text-sm tracking-[0.1em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
               >
                 About
               </button>
-              <Link 
-                to="/order"
-                className="text-sm tracking-[0.1em] uppercase bg-primary/10 text-primary px-4 py-2 rounded-full hover:bg-primary hover:text-primary-foreground transition-all duration-300"
-              >
-                Order Now
-              </Link>
+
             </div>
           </nav>
         )}

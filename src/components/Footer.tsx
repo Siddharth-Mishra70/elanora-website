@@ -8,10 +8,10 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col items-center text-center">
           {/* Brand Logo */}
-          <h2 className="luxury-heading text-3xl md:text-4xl font-light rose-gold-gradient-text mb-4">
+          <h2 className="luxury-heading text-3xl md:text-4xl font-light mb-4" style={{ color: '#652E2F' }}>
             ELANORA
           </h2>
-          
+
           {/* Tagline */}
           <p className="font-serif text-lg text-warm-brown/70 italic mb-8 max-w-md">
             Luxury AD Stone Jewellery Crafted for Grace

@@ -18,7 +18,7 @@ interface FeaturedProductsProps {
 }
 
 const FeaturedProducts = ({ products, onOrderClick, filterCategory }: FeaturedProductsProps) => {
-  const filteredProducts = filterCategory 
+  const filteredProducts = filterCategory
     ? products.filter(p => p.category.toLowerCase() === filterCategory.toLowerCase())
     : products;
 
@@ -34,7 +34,7 @@ const FeaturedProducts = ({ products, onOrderClick, filterCategory }: FeaturedPr
             {filterCategory ? `Our ${filterCategory}` : "Exquisite Pieces"}
           </h2>
           <p className="max-w-xl mx-auto text-muted-foreground">
-            Each piece is meticulously crafted with premium AD stones, reflecting timeless elegance and modern sophistication.
+
           </p>
         </div>
 
@@ -53,7 +53,7 @@ const FeaturedProducts = ({ products, onOrderClick, filterCategory }: FeaturedPr
         {/* View All CTA */}
         {filterCategory && (
           <div className="text-center mt-16">
-            <button 
+            <button
               onClick={() => window.location.reload()}
               className="outline-gold-button"
             >
